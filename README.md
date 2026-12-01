@@ -1,4 +1,19 @@
-# 📈 HMM Identification Regime-Based Portfolio Optimization Project
+<div align="center">
+
+# Regime-Based Portfolio Optimization with Hidden Markov Models
+
+**Four macroeconomic regimes, identified with a Hidden Markov Model, drive a dynamic multi-asset allocation (1990–2025).**
+
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![pandas](https://img.shields.io/badge/pandas-2.3-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-1.26-013243?logo=numpy&logoColor=white)](https://numpy.org/)
+[![SciPy](https://img.shields.io/badge/SciPy-1.15-8CAAE6?logo=scipy&logoColor=white)](https://scipy.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![hmmlearn](https://img.shields.io/badge/hmmlearn-HMM-4B6C8C)]()
+[![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![license](https://img.shields.io/badge/license-MIT-64748B)](LICENSE)
+
+</div>
 
 A comprehensive implementation of Hidden Markov Model (HMM) regime identification and regime-aware portfolio optimization strategies for enhanced risk-adjusted returns.
 
